@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "小小补剂日记",
+  "short_name": "补剂日记",
+  "description": "记录每日补剂计划与打卡",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f1",
+  "theme_color": "#f7f6f1",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
